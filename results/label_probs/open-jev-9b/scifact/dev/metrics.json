@@ -1,0 +1,69 @@
+{
+  "n": 300,
+  "accuracy": 0.8,
+  "macro_f1": 0.7905,
+  "micro_f1": 0.8,
+  "invalid": 0,
+  "per_class": {
+    "SUPPORTS": {
+      "precision": 0.7178,
+      "recall": 0.9435,
+      "f1": 0.8153,
+      "support": 124
+    },
+    "REFUTES": {
+      "precision": 0.8148,
+      "recall": 0.6875,
+      "f1": 0.7458,
+      "support": 64
+    },
+    "NOINFO": {
+      "precision": 0.9518,
+      "recall": 0.7054,
+      "f1": 0.8103,
+      "support": 112
+    }
+  },
+  "confusion": {
+    "SUPPORTS": {
+      "SUPPORTS": 117,
+      "REFUTES": 4,
+      "NOINFO": 3,
+      "INVALID": 0
+    },
+    "REFUTES": {
+      "SUPPORTS": 19,
+      "REFUTES": 44,
+      "NOINFO": 1,
+      "INVALID": 0
+    },
+    "NOINFO": {
+      "SUPPORTS": 27,
+      "REFUTES": 6,
+      "NOINFO": 79,
+      "INVALID": 0
+    }
+  },
+  "mean_p_gold": 0.7662,
+  "nll": 0.6928,
+  "brier": 0.321,
+  "ece": 0.1146,
+  "model": "open-jev-9b",
+  "model_config": {
+    "backend": "open-jev",
+    "model": "ZefanCai/Open-Jev-9B",
+    "revision": "47e966881e489511c0c7f5633a9e1960a676a551"
+  },
+  "dataset": "scifact",
+  "split": "dev",
+  "limit": null,
+  "seed": 0,
+  "missing": 0,
+  "prompt": {
+    "claim_prefix": "Claim:",
+    "evidence_prefix": "Evidences:",
+    "question": "Based on the evidences the claim is:",
+    "answer_instruction": null
+  },
+  "timestamp": "2026-12-14T21:10:24"
+}

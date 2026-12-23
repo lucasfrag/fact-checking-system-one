@@ -1,0 +1,16 @@
+<bos><|turn>user
+Claim: Building a wall on the U.S.-Mexico border will take literally years.
+
+Evidences:
+Meantime, engineering experts agree the wall would most likely take years to complete. Keep in mind, too, it took more than six years to build roughly 700 miles of fence and barriers along the roughly 2,000-mile U. S.-Mexico border.
+
+Based on the evidences the claim is:
+- TRUE: The statement is accurate and there's nothing significant missing.
+- MOSTLY TRUE: The statement is accurate but needs clarification or additional information.
+- HALF TRUE: The statement is partially accurate but leaves out important details or takes things out of context.
+- MOSTLY FALSE: The statement contains an element of truth but ignores critical facts that would give a different impression.
+- FALSE: The statement is not accurate.
+- PANTS ON FIRE: The statement is not accurate and makes a ridiculous claim.
+
+Answer with the label only, written exactly as above.<turn|>
+<|turn>model

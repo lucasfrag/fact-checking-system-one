@@ -1,0 +1,129 @@
+{
+  "n": 1273,
+  "accuracy": 0.3009,
+  "macro_f1": 0.1989,
+  "micro_f1": 0.3009,
+  "invalid": 0,
+  "per_class": {
+    "TRUE": {
+      "precision": 0.8889,
+      "recall": 0.0762,
+      "f1": 0.1404,
+      "support": 210
+    },
+    "MOSTLY TRUE": {
+      "precision": 0.3679,
+      "recall": 0.6546,
+      "f1": 0.4711,
+      "support": 249
+    },
+    "HALF TRUE": {
+      "precision": 0.5,
+      "recall": 0.0188,
+      "f1": 0.0362,
+      "support": 266
+    },
+    "MOSTLY FALSE": {
+      "precision": 0.239,
+      "recall": 0.816,
+      "f1": 0.3697,
+      "support": 212
+    },
+    "FALSE": {
+      "precision": 0.3247,
+      "recall": 0.1008,
+      "f1": 0.1538,
+      "support": 248
+    },
+    "PANTS ON FIRE": {
+      "precision": 1.0,
+      "recall": 0.0114,
+      "f1": 0.0225,
+      "support": 88
+    }
+  },
+  "confusion": {
+    "TRUE": {
+      "TRUE": 16,
+      "MOSTLY TRUE": 133,
+      "HALF TRUE": 0,
+      "MOSTLY FALSE": 58,
+      "FALSE": 3,
+      "PANTS ON FIRE": 0,
+      "INVALID": 0
+    },
+    "MOSTLY TRUE": {
+      "TRUE": 0,
+      "MOSTLY TRUE": 163,
+      "HALF TRUE": 0,
+      "MOSTLY FALSE": 85,
+      "FALSE": 1,
+      "PANTS ON FIRE": 0,
+      "INVALID": 0
+    },
+    "HALF TRUE": {
+      "TRUE": 2,
+      "MOSTLY TRUE": 86,
+      "HALF TRUE": 5,
+      "MOSTLY FALSE": 170,
+      "FALSE": 3,
+      "PANTS ON FIRE": 0,
+      "INVALID": 0
+    },
+    "MOSTLY FALSE": {
+      "TRUE": 0,
+      "MOSTLY TRUE": 30,
+      "HALF TRUE": 2,
+      "MOSTLY FALSE": 173,
+      "FALSE": 7,
+      "PANTS ON FIRE": 0,
+      "INVALID": 0
+    },
+    "FALSE": {
+      "TRUE": 0,
+      "MOSTLY TRUE": 30,
+      "HALF TRUE": 0,
+      "MOSTLY FALSE": 193,
+      "FALSE": 25,
+      "PANTS ON FIRE": 0,
+      "INVALID": 0
+    },
+    "PANTS ON FIRE": {
+      "TRUE": 0,
+      "MOSTLY TRUE": 1,
+      "HALF TRUE": 3,
+      "MOSTLY FALSE": 45,
+      "FALSE": 38,
+      "PANTS ON FIRE": 1,
+      "INVALID": 0
+    }
+  },
+  "mean_p_gold": 0.2953,
+  "nll": 11.2846,
+  "brier": 1.3275,
+  "ece": 0.6433,
+  "mean_label_mass": 1.0,
+  "median_label_mass": 1.0,
+  "model": "qwen3-8b",
+  "model_config": {
+    "backend": "hf",
+    "dtype": "bfloat16",
+    "batch_size": 8,
+    "model": "Qwen/Qwen3-8B",
+    "chat_template_kwargs": {
+      "enable_thinking": false
+    }
+  },
+  "dataset": "liar",
+  "split": "test",
+  "limit": null,
+  "seed": 0,
+  "missing": 0,
+  "prompt": {
+    "claim_prefix": "Claim:",
+    "evidence_prefix": "Evidences:",
+    "question": "Based on the evidences the claim is:",
+    "answer_instruction": "Answer with the label only, written exactly as above."
+  },
+  "timestamp": "2026-12-14T19:16:09"
+}

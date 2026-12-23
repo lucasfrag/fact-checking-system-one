@@ -1,0 +1,123 @@
+{
+  "n": 1273,
+  "accuracy": 0.3991,
+  "macro_f1": 0.3669,
+  "micro_f1": 0.3991,
+  "invalid": 0,
+  "per_class": {
+    "TRUE": {
+      "precision": 0.5789,
+      "recall": 0.5238,
+      "f1": 0.55,
+      "support": 210
+    },
+    "MOSTLY TRUE": {
+      "precision": 0.3961,
+      "recall": 0.49,
+      "f1": 0.4381,
+      "support": 249
+    },
+    "HALF TRUE": {
+      "precision": 0.3825,
+      "recall": 0.312,
+      "f1": 0.3437,
+      "support": 266
+    },
+    "MOSTLY FALSE": {
+      "precision": 0.3121,
+      "recall": 0.2075,
+      "f1": 0.2493,
+      "support": 212
+    },
+    "FALSE": {
+      "precision": 0.3575,
+      "recall": 0.5565,
+      "f1": 0.4353,
+      "support": 248
+    },
+    "PANTS ON FIRE": {
+      "precision": 0.3548,
+      "recall": 0.125,
+      "f1": 0.1849,
+      "support": 88
+    }
+  },
+  "confusion": {
+    "TRUE": {
+      "TRUE": 110,
+      "MOSTLY TRUE": 68,
+      "HALF TRUE": 7,
+      "MOSTLY FALSE": 8,
+      "FALSE": 12,
+      "PANTS ON FIRE": 5,
+      "INVALID": 0
+    },
+    "MOSTLY TRUE": {
+      "TRUE": 34,
+      "MOSTLY TRUE": 122,
+      "HALF TRUE": 50,
+      "MOSTLY FALSE": 13,
+      "FALSE": 29,
+      "PANTS ON FIRE": 1,
+      "INVALID": 0
+    },
+    "HALF TRUE": {
+      "TRUE": 14,
+      "MOSTLY TRUE": 63,
+      "HALF TRUE": 83,
+      "MOSTLY FALSE": 36,
+      "FALSE": 67,
+      "PANTS ON FIRE": 3,
+      "INVALID": 0
+    },
+    "MOSTLY FALSE": {
+      "TRUE": 17,
+      "MOSTLY TRUE": 21,
+      "HALF TRUE": 49,
+      "MOSTLY FALSE": 44,
+      "FALSE": 76,
+      "PANTS ON FIRE": 5,
+      "INVALID": 0
+    },
+    "FALSE": {
+      "TRUE": 12,
+      "MOSTLY TRUE": 29,
+      "HALF TRUE": 25,
+      "MOSTLY FALSE": 38,
+      "FALSE": 138,
+      "PANTS ON FIRE": 6,
+      "INVALID": 0
+    },
+    "PANTS ON FIRE": {
+      "TRUE": 3,
+      "MOSTLY TRUE": 5,
+      "HALF TRUE": 3,
+      "MOSTLY FALSE": 2,
+      "FALSE": 64,
+      "PANTS ON FIRE": 11,
+      "INVALID": 0
+    }
+  },
+  "mean_p_gold": 0.3284,
+  "nll": 1.5498,
+  "brier": 0.7417,
+  "ece": 0.1139,
+  "model": "open-jev-9b",
+  "model_config": {
+    "backend": "open-jev",
+    "model": "ZefanCai/Open-Jev-9B",
+    "revision": "47e966881e489511c0c7f5633a9e1960a676a551"
+  },
+  "dataset": "liar",
+  "split": "test",
+  "limit": null,
+  "seed": 0,
+  "missing": 0,
+  "prompt": {
+    "claim_prefix": "Claim:",
+    "evidence_prefix": "Evidences:",
+    "question": "Based on the evidences the claim is:",
+    "answer_instruction": null
+  },
+  "timestamp": "2026-12-14T21:08:42"
+}

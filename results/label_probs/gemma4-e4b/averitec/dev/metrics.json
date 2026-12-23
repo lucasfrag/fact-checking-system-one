@@ -1,0 +1,88 @@
+{
+  "n": 500,
+  "accuracy": 0.742,
+  "macro_f1": 0.6078,
+  "micro_f1": 0.742,
+  "invalid": 0,
+  "per_class": {
+    "Supported": {
+      "precision": 0.8909,
+      "recall": 0.8033,
+      "f1": 0.8448,
+      "support": 122
+    },
+    "Refuted": {
+      "precision": 0.9031,
+      "recall": 0.7639,
+      "f1": 0.8277,
+      "support": 305
+    },
+    "Not Enough Evidence": {
+      "precision": 0.2935,
+      "recall": 0.7714,
+      "f1": 0.4252,
+      "support": 35
+    },
+    "Conflicting Evidence/Cherrypicking": {
+      "precision": 0.325,
+      "recall": 0.3421,
+      "f1": 0.3333,
+      "support": 38
+    }
+  },
+  "confusion": {
+    "Supported": {
+      "Supported": 98,
+      "Refuted": 6,
+      "Not Enough Evidence": 12,
+      "Conflicting Evidence/Cherrypicking": 6,
+      "INVALID": 0
+    },
+    "Refuted": {
+      "Supported": 8,
+      "Refuted": 233,
+      "Not Enough Evidence": 45,
+      "Conflicting Evidence/Cherrypicking": 19,
+      "INVALID": 0
+    },
+    "Not Enough Evidence": {
+      "Supported": 2,
+      "Refuted": 4,
+      "Not Enough Evidence": 27,
+      "Conflicting Evidence/Cherrypicking": 2,
+      "INVALID": 0
+    },
+    "Conflicting Evidence/Cherrypicking": {
+      "Supported": 2,
+      "Refuted": 15,
+      "Not Enough Evidence": 8,
+      "Conflicting Evidence/Cherrypicking": 13,
+      "INVALID": 0
+    }
+  },
+  "mean_p_gold": 0.7347,
+  "nll": 1.2181,
+  "brier": 0.4192,
+  "ece": 0.1814,
+  "mean_label_mass": 0.9976,
+  "median_label_mass": 0.9992,
+  "model": "gemma4-e4b",
+  "model_config": {
+    "backend": "hf",
+    "dtype": "bfloat16",
+    "batch_size": 8,
+    "model": "google/gemma-4-E4B-it"
+  },
+  "dataset": "averitec",
+  "split": "dev",
+  "limit": null,
+  "seed": 0,
+  "missing": 0,
+  "prompt": {
+    "claim_prefix": "Claim:",
+    "evidence_prefix": "Evidences:",
+    "question": "Based on the evidences the claim is:",
+    "answer_instruction": "Answer with the label only, written exactly as above."
+  },
+  "timestamp": "2026-12-14T19:27:59"
+}

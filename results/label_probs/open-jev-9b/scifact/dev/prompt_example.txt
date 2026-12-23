@@ -1,0 +1,12 @@
+{
+  "state": {
+    "claim": "0-dimensional biomaterials show inductive properties.",
+    "evidences": "[Abstract 1] Title: New opportunities: the use of nanotechnologies to manipulate and track stem cells.\nNanotechnologies are emerging platforms that could be useful in measuring, understanding, and manipulating stem cells. Examples include magnetic nanoparticles and quantum dots for stem cell labeling and in vivo tracking; nanoparticles, carbon nanotubes, and polyplexes for the intracellular delivery of genes/oligonucleotides and protein/peptides; and engineered nanometer-scale scaffolds for stem cell differentiation and transplantation. This review examines the use of nanotechnologies for stem cell tracking, differentiation, and transplantation. We further discuss their utility and the potential concerns regarding their cytotoxicity."
+  },
+  "instructions": "Based on the evidences the claim is:",
+  "criteria": {
+    "SUPPORTS": "You have more reason to believe the claim is true after reading the abstract(s): some set of sentences, taken together in the context of the abstract, provides reasonable support that the claim is true.",
+    "REFUTES": "You have more reason to believe the claim is false after reading the abstract(s): some set of sentences, taken together in the context of the abstract, contradicts the claim.",
+    "NOINFO": "The abstract(s) do not provide any relevant evidence to support or contradict the claim."
+  }
+}

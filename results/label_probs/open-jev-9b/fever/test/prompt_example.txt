@@ -1,0 +1,12 @@
+{
+  "state": {
+    "claim": "Kareena Kapoor was a commercial failure.",
+    "evidences": "[Kareena Kapoor] This initial success was followed by a series of commercial failures and repetitive roles, which garnered her negative reviews.\n[Shahid Kapoor filmography] Kapoor found little success in the next two years; all five of his releases, including the thriller Fida (2004) and the drama Shikhar (2005), were commercial failures."
+  },
+  "instructions": "Based on the evidences the claim is:",
+  "criteria": {
+    "SUPPORTS": "The evidence directly states information that supports the claim, or information that is synonymous with information in the claim (possibly in conjunction with other evidence sentences).",
+    "REFUTES": "The evidence directly states information that refutes the claim: information that is antonymous with the claim, that refutes it through negation or quantification, or that is about a different entity where only one is permitted (e.g. place of birth can only be one place); possibly in conjunction with other evidence sentences.",
+    "NOT ENOUGH INFO": "The claim cannot be supported or refuted by the information given (e.g. because it is too general, or too specific)."
+  }
+}

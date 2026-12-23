@@ -1,0 +1,75 @@
+{
+  "n": 9908,
+  "accuracy": 0.7559,
+  "macro_f1": 0.7454,
+  "micro_f1": 0.7559,
+  "invalid": 0,
+  "per_class": {
+    "SUPPORTS": {
+      "precision": 0.7027,
+      "recall": 0.9634,
+      "f1": 0.8127,
+      "support": 3305
+    },
+    "REFUTES": {
+      "precision": 0.7927,
+      "recall": 0.7811,
+      "f1": 0.7869,
+      "support": 3294
+    },
+    "NOT ENOUGH INFO": {
+      "precision": 0.8128,
+      "recall": 0.5234,
+      "f1": 0.6368,
+      "support": 3309
+    }
+  },
+  "confusion": {
+    "SUPPORTS": {
+      "SUPPORTS": 3184,
+      "REFUTES": 92,
+      "NOT ENOUGH INFO": 29,
+      "INVALID": 0
+    },
+    "REFUTES": {
+      "SUPPORTS": 351,
+      "REFUTES": 2573,
+      "NOT ENOUGH INFO": 370,
+      "INVALID": 0
+    },
+    "NOT ENOUGH INFO": {
+      "SUPPORTS": 996,
+      "REFUTES": 581,
+      "NOT ENOUGH INFO": 1732,
+      "INVALID": 0
+    }
+  },
+  "mean_p_gold": 0.7551,
+  "nll": 4.5444,
+  "brier": 0.4699,
+  "ece": 0.2306,
+  "mean_label_mass": 1.0,
+  "median_label_mass": 1.0,
+  "model": "qwen3-8b",
+  "model_config": {
+    "backend": "hf",
+    "dtype": "bfloat16",
+    "batch_size": 8,
+    "model": "Qwen/Qwen3-8B",
+    "chat_template_kwargs": {
+      "enable_thinking": false
+    }
+  },
+  "dataset": "fever",
+  "split": "test",
+  "limit": null,
+  "seed": 0,
+  "missing": 0,
+  "prompt": {
+    "claim_prefix": "Claim:",
+    "evidence_prefix": "Evidences:",
+    "question": "Based on the evidences the claim is:",
+    "answer_instruction": "Answer with the label only, written exactly as above."
+  },
+  "timestamp": "2026-12-14T19:09:21"
+}

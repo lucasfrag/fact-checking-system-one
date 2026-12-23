@@ -1,0 +1,88 @@
+{
+  "n": 1535,
+  "accuracy": 0.6007,
+  "macro_f1": 0.5441,
+  "micro_f1": 0.6007,
+  "invalid": 0,
+  "per_class": {
+    "SUPPORTS": {
+      "precision": 0.6993,
+      "recall": 0.7538,
+      "f1": 0.7255,
+      "support": 654
+    },
+    "REFUTES": {
+      "precision": 0.6975,
+      "recall": 0.4466,
+      "f1": 0.5446,
+      "support": 253
+    },
+    "NOT_ENOUGH_INFO": {
+      "precision": 0.6266,
+      "recall": 0.5063,
+      "f1": 0.5601,
+      "support": 474
+    },
+    "DISPUTED": {
+      "precision": 0.2667,
+      "recall": 0.4935,
+      "f1": 0.3462,
+      "support": 154
+    }
+  },
+  "confusion": {
+    "SUPPORTS": {
+      "SUPPORTS": 493,
+      "REFUTES": 10,
+      "NOT_ENOUGH_INFO": 78,
+      "DISPUTED": 73,
+      "INVALID": 0
+    },
+    "REFUTES": {
+      "SUPPORTS": 25,
+      "REFUTES": 113,
+      "NOT_ENOUGH_INFO": 47,
+      "DISPUTED": 68,
+      "INVALID": 0
+    },
+    "NOT_ENOUGH_INFO": {
+      "SUPPORTS": 138,
+      "REFUTES": 28,
+      "NOT_ENOUGH_INFO": 240,
+      "DISPUTED": 68,
+      "INVALID": 0
+    },
+    "DISPUTED": {
+      "SUPPORTS": 49,
+      "REFUTES": 11,
+      "NOT_ENOUGH_INFO": 18,
+      "DISPUTED": 76,
+      "INVALID": 0
+    }
+  },
+  "mean_p_gold": 0.5836,
+  "nll": 2.2173,
+  "brier": 0.6804,
+  "ece": 0.2957,
+  "mean_label_mass": 0.9985,
+  "median_label_mass": 0.9993,
+  "model": "gemma4-e4b",
+  "model_config": {
+    "backend": "hf",
+    "dtype": "bfloat16",
+    "batch_size": 8,
+    "model": "google/gemma-4-E4B-it"
+  },
+  "dataset": "climatefever",
+  "split": "test",
+  "limit": null,
+  "seed": 0,
+  "missing": 0,
+  "prompt": {
+    "claim_prefix": "Claim:",
+    "evidence_prefix": "Evidences:",
+    "question": "Based on the evidences the claim is:",
+    "answer_instruction": "Answer with the label only, written exactly as above."
+  },
+  "timestamp": "2026-12-14T20:35:23"
+}

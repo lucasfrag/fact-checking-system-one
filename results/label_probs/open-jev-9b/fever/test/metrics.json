@@ -1,0 +1,69 @@
+{
+  "n": 9908,
+  "accuracy": 0.8056,
+  "macro_f1": 0.8023,
+  "micro_f1": 0.8056,
+  "invalid": 0,
+  "per_class": {
+    "SUPPORTS": {
+      "precision": 0.7853,
+      "recall": 0.9495,
+      "f1": 0.8596,
+      "support": 3305
+    },
+    "REFUTES": {
+      "precision": 0.8539,
+      "recall": 0.7842,
+      "f1": 0.8175,
+      "support": 3294
+    },
+    "NOT ENOUGH INFO": {
+      "precision": 0.7832,
+      "recall": 0.6833,
+      "f1": 0.7298,
+      "support": 3309
+    }
+  },
+  "confusion": {
+    "SUPPORTS": {
+      "SUPPORTS": 3138,
+      "REFUTES": 69,
+      "NOT ENOUGH INFO": 98,
+      "INVALID": 0
+    },
+    "REFUTES": {
+      "SUPPORTS": 183,
+      "REFUTES": 2583,
+      "NOT ENOUGH INFO": 528,
+      "INVALID": 0
+    },
+    "NOT ENOUGH INFO": {
+      "SUPPORTS": 675,
+      "REFUTES": 373,
+      "NOT ENOUGH INFO": 2261,
+      "INVALID": 0
+    }
+  },
+  "mean_p_gold": 0.792,
+  "nll": 0.8358,
+  "brier": 0.3348,
+  "ece": 0.1395,
+  "model": "open-jev-9b",
+  "model_config": {
+    "backend": "open-jev",
+    "model": "ZefanCai/Open-Jev-9B",
+    "revision": "47e966881e489511c0c7f5633a9e1960a676a551"
+  },
+  "dataset": "fever",
+  "split": "test",
+  "limit": null,
+  "seed": 0,
+  "missing": 0,
+  "prompt": {
+    "claim_prefix": "Claim:",
+    "evidence_prefix": "Evidences:",
+    "question": "Based on the evidences the claim is:",
+    "answer_instruction": null
+  },
+  "timestamp": "2026-12-14T21:03:18"
+}

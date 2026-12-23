@@ -1,0 +1,72 @@
+{
+  "n": 300,
+  "accuracy": 0.7933,
+  "macro_f1": 0.7799,
+  "micro_f1": 0.7933,
+  "invalid": 0,
+  "per_class": {
+    "SUPPORTS": {
+      "precision": 0.7372,
+      "recall": 0.9274,
+      "f1": 0.8214,
+      "support": 124
+    },
+    "REFUTES": {
+      "precision": 0.8077,
+      "recall": 0.6562,
+      "f1": 0.7241,
+      "support": 64
+    },
+    "NOINFO": {
+      "precision": 0.8804,
+      "recall": 0.7232,
+      "f1": 0.7941,
+      "support": 112
+    }
+  },
+  "confusion": {
+    "SUPPORTS": {
+      "SUPPORTS": 115,
+      "REFUTES": 7,
+      "NOINFO": 2,
+      "INVALID": 0
+    },
+    "REFUTES": {
+      "SUPPORTS": 13,
+      "REFUTES": 42,
+      "NOINFO": 9,
+      "INVALID": 0
+    },
+    "NOINFO": {
+      "SUPPORTS": 28,
+      "REFUTES": 3,
+      "NOINFO": 81,
+      "INVALID": 0
+    }
+  },
+  "mean_p_gold": 0.7897,
+  "nll": 1.4913,
+  "brier": 0.3671,
+  "ece": 0.1775,
+  "mean_label_mass": 0.9947,
+  "median_label_mass": 0.9972,
+  "model": "gemma4-e4b",
+  "model_config": {
+    "backend": "hf",
+    "dtype": "bfloat16",
+    "batch_size": 8,
+    "model": "google/gemma-4-E4B-it"
+  },
+  "dataset": "scifact",
+  "split": "dev",
+  "limit": null,
+  "seed": 0,
+  "missing": 0,
+  "prompt": {
+    "claim_prefix": "Claim:",
+    "evidence_prefix": "Evidences:",
+    "question": "Based on the evidences the claim is:",
+    "answer_instruction": "Answer with the label only, written exactly as above."
+  },
+  "timestamp": "2026-12-14T20:26:39"
+}

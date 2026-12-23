@@ -1,0 +1,72 @@
+{
+  "n": 9908,
+  "accuracy": 0.7768,
+  "macro_f1": 0.7687,
+  "micro_f1": 0.7768,
+  "invalid": 0,
+  "per_class": {
+    "SUPPORTS": {
+      "precision": 0.7182,
+      "recall": 0.9631,
+      "f1": 0.8228,
+      "support": 3305
+    },
+    "REFUTES": {
+      "precision": 0.8196,
+      "recall": 0.8054,
+      "f1": 0.8124,
+      "support": 3294
+    },
+    "NOT ENOUGH INFO": {
+      "precision": 0.8312,
+      "recall": 0.5624,
+      "f1": 0.6709,
+      "support": 3309
+    }
+  },
+  "confusion": {
+    "SUPPORTS": {
+      "SUPPORTS": 3183,
+      "REFUTES": 67,
+      "NOT ENOUGH INFO": 55,
+      "INVALID": 0
+    },
+    "REFUTES": {
+      "SUPPORTS": 318,
+      "REFUTES": 2653,
+      "NOT ENOUGH INFO": 323,
+      "INVALID": 0
+    },
+    "NOT ENOUGH INFO": {
+      "SUPPORTS": 931,
+      "REFUTES": 517,
+      "NOT ENOUGH INFO": 1861,
+      "INVALID": 0
+    }
+  },
+  "mean_p_gold": 0.7734,
+  "nll": 2.1499,
+  "brier": 0.4145,
+  "ece": 0.198,
+  "mean_label_mass": 0.9994,
+  "median_label_mass": 0.9998,
+  "model": "gemma4-e4b",
+  "model_config": {
+    "backend": "hf",
+    "dtype": "bfloat16",
+    "batch_size": 8,
+    "model": "google/gemma-4-E4B-it"
+  },
+  "dataset": "fever",
+  "split": "test",
+  "limit": null,
+  "seed": 0,
+  "missing": 0,
+  "prompt": {
+    "claim_prefix": "Claim:",
+    "evidence_prefix": "Evidences:",
+    "question": "Based on the evidences the claim is:",
+    "answer_instruction": "Answer with the label only, written exactly as above."
+  },
+  "timestamp": "2026-12-14T20:15:47"
+}

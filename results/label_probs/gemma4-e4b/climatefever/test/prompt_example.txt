@@ -1,0 +1,18 @@
+<bos><|turn>user
+Claim: Global warming is driving polar bears toward extinction
+
+Evidences:
+1. [Extinction risk from global warming] "Recent Research Shows Human Activity Driving Earth Towards Global Extinction Event".
+2. [Global warming] Environmental impacts include the extinction or relocation of many species as their ecosystems change, most immediately the environments of coral reefs, mountains, and the Arctic.
+3. [Global warming] Rising temperatures push bees to their physiological limits, and could cause the extinction of bee populations.
+4. [Habitat destruction] Rising global temperatures, caused by the greenhouse effect, contribute to habitat destruction, endangering various species, such as the polar bear.
+5. [Polar bear] "Bear hunting caught in global warming debate".
+
+Based on the evidences the claim is:
+- SUPPORTS: At least one evidence sentence supports the claim and all the others do not give enough information (none refutes it).
+- REFUTES: At least one evidence sentence refutes the claim and all the others do not give enough information (none supports it).
+- NOT_ENOUGH_INFO: None of the evidence sentences supports or refutes the claim: all of them do not give enough information to validate it.
+- DISPUTED: There is both supporting and refuting evidence for the claim among the evidence sentences.
+
+Answer with the label only, written exactly as above.<turn|>
+<|turn>model
