@@ -20,6 +20,7 @@ export FLASHINFER_WORKSPACE_BASE="$JEV_ROOT"           # o FlashInfer acrescenta
 export VLLM_NO_USAGE_STATS=1 DO_NOT_TRACK=1         # o vLLM não grava estatísticas de uso em ~/.config
 export PIP_CACHE_DIR="$JEV_ROOT/.cache/pip"
 export CONDA_REGISTER_ENVS=false                    # o conda não anota os envs em ~/.conda/environments.txt
+export CONDA_PKGS_DIRS="$JEV_ROOT/envs/conda/pkgs"       # cache de pacotes do conda no projeto (ignora o pkgs_dirs do ~/.condarc)
 export PYTHONNOUSERSITE=1                           # ignora pacotes em ~/.local: só o que está no env do projeto
 
 # Pasta de um env conda do projeto (envs/<nome>). Sem ele, explica como criar e falha.
@@ -42,3 +43,15 @@ jev_require_gpu() {
     return 1
   fi
 }
+
+# Chaves e ajustes locais em .env (fora do git): exporta só as linhas VAR=valor com valor não vazio
+# (um CUDA_VISIBLE_DEVICES vazio esconderia todas as GPUs). Variáveis já definidas no shell têm prioridade.
+if [ -f "$JEV_ROOT/.env" ]; then
+  while IFS='=' read -r _k _v; do
+    _k=${_k//[[:space:]]/}
+    case "$_k" in ''|\#*) continue ;; esac
+    _v=${_v%$'\r'}; _v=${_v#\"}; _v=${_v%\"}; _v=${_v#\'}; _v=${_v%\'}
+    if [ -n "$_v" ] && [ -z "${!_k+x}" ]; then export "$_k=$_v"; fi
+  done < "$JEV_ROOT/.env"
+  unset _k _v
+fi

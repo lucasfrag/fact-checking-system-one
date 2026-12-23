@@ -3,6 +3,7 @@ __pycache__/
 
 # resultados dos experimentos: versionados (execuções completas); testes com --limit (_n<N>) e o mock ficam de fora
 results/*/*/*_n*/
+results/label_probs/*/*/*_n*/
 results/mock*/
 
 # dados: gerados por `python download_data.py` (não redistribuímos os datasets)
@@ -17,3 +18,6 @@ results_archive/
 envs/
 hf-cache/
 .cache/
+
+# chaves de API e tokens (ver scripts/env.sh)
+.env
