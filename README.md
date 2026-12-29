@@ -1,4 +1,4 @@
-# System One Models vs. LLMs for Fact-Checking with Original Evidence
+# Thinking Fast About Claims: System One Models versus Small LLMs for Zero-Shot Fact-Checking Verdicts
 
 This repository evaluates models on the **verdict step** of fact-checking. Each model receives a claim together with
 the **original evidence released with the dataset** (no retrieval of our own) and must choose one of the
