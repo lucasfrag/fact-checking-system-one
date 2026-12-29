@@ -36,12 +36,12 @@ run on a shared server and be removed by deleting the folder.
 ## How to run
 
 ### 1) Clone the repository
-
+<!--
 ```bash
 git clone https://github.com/lucasfrag/jev-fact-checking.git
 cd jev-fact-checking
 ```
-
+-->
 ### 2) Configure the environment
 
 On a machine with several GPUs, choose yours first (the scripts refuse to run otherwise). Repeat this in every new
